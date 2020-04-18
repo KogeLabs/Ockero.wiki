@@ -77,9 +77,26 @@ private val sprite = Sprite("/textures/boss.gif") // The default position is x=0
 ```
 In the render function we can draw the sprite:
 ``` Kotlin 
+override fun init() {
+        sprite.init() // init the Sprite and load the image sprite to the GPU.
+}
+
 override fun render(g: Graphics) {
         g.draw(sprite) // We use the Class Graphics to render the Sprite on the scene.
-    }
+}
+```
+## Drawing Text
+We need first to set the Font to use in the Game session. Koge will generate the font from the java.awt library. 
+The code should look like this:
+
+``` Kotlin 
+override fun init() {
+        font.init(java.awt.Font(java.awt.Font.MONOSPACED, java.awt.Font.PLAIN, 16), true)
+}
+
+override fun render(g: Graphics) {
+        g.drawText("Dummy text",10f,10f)
+}
 ```
  
 
