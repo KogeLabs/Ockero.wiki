@@ -16,7 +16,7 @@ fun main() {
   // Your code here
 }
 ``` 
-Moving to the interesting part. We'll start with the central entry point to the Koge word namely the Class **Game**. The code should look like this:
+Moving to the interesting part. We'll start with the central entry point to the Koge word, namely the Class **Game**. The code should look like this:
 
 ``` Kotlin
 import org.koge.engine.Game
@@ -38,7 +38,31 @@ class MyGame(width: Int, height: Int, title: String) : Game(width, height, title
 
 
 fun main() {
+    // Create the game scene with a 800x600 window
     val myGame= MyGame(800, 600, "Koge Game")
+    // let start our game
     myGame.start()
 }
 ```
+
+In the class MyGame we extended the class Game and we override some functions. The first one is the function **init**.
+Here we will Initialize our scene and Assetes:  
+``` Kotlin
+    override fun init() {
+
+    }
+``` 
+The **run** function, or the game loop, will hold our game logic.
+``` Kotlin
+    override fun run(fps: Int) {
+    }
+```
+
+``` Kotlin
+    override fun render(g: Graphics) {
+    }
+``` 
+``` Kotlin
+    override fun destroy() {
+    }
+``` 
