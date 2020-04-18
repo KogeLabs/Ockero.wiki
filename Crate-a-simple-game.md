@@ -71,8 +71,12 @@ After we stop the game, the **destroy** function will be called internally. Here
 ``` 
 ## Drawing Sprites
 We need a few images and _sound (not yet implemented)_ to make our game look nice and pretty. To make the assets available to the game, we have to place them in the folder `resources/textures` for images and `resources/sounds` for sound effects (more on that later). 
+To draw Textures on the scene, first we need to crate a Sprite object that hold the Texture information and the position where to draw it.
+``` Kotlin 
+private var sprite = Sprite("/textures/boss.gif") // The default position is x=0 and y=0
+```
 
-To do the actual drawing first we need to crate a Sprite object that hold the 
+ 
 
 
 
