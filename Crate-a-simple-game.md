@@ -1,14 +1,16 @@
 Before diving into the APIs provided by Koge, let's create a very simple "game" to introduce the first concepts of creating game using Koge.
 
 In this page we'll look at:
-1. Creating the game window
+1. Creating the Game scene
 2. Drawing Sprites
 3. Drawing Text
 4. Handel User input
+5. Playing sound effects 
 
 ## Project Setup
 Refer to the page [Getting Started](https://github.com/MoncefYabi/Koge/wiki/Getting-Started).
-## Creating the game window
+
+## Game scene
 First we need to setup our scene. We need to create a Kotlin file in the folder **app**, ex.: app.kt. This file will hold the main() function for our game.
 
 ``` Kotlin
@@ -67,4 +69,10 @@ After we stop the game, the **destroy** function will be called internally. Here
     override fun destroy() {
     }
 ``` 
+## Drawing Sprites
+We need a few images and _sound (not yet implemented)_ to make our game look nice and pretty. To make the assets available to the game, we have to place them in the folder `resources/textures` for images and `resources/sounds` for sound effects (more on that later). 
+
+To do the actual drawing first we need to crate a Sprite object that hold the 
+
+
 
