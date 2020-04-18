@@ -57,12 +57,14 @@ The **run** function, or the game loop, will hold our game logic.
     override fun run(fps: Int) {
     }
 ```
-
+Time to render our Assets. In the **render** function, we'll add our rendering code.
 ``` Kotlin
     override fun render(g: Graphics) {
     }
 ``` 
+After we stop the game, the **destroy** function will be called internally. Here we can destroy the objects loaded during the game session.   
 ``` Kotlin
     override fun destroy() {
     }
 ``` 
+
