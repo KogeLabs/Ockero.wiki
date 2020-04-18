@@ -1,2 +1,10 @@
-1. [Getting Started](https://github.com/MoncefYabi/Koge/wiki/Getting-Started)
-2. [Crate a simple game](https://github.com/MoncefYabi/Koge/wiki/Crate-a-simple-game)
+# Table of Contents
+<details><summary>Getting Started</summary>
+
+* [[Getting Started]]
+</details>
+
+<details><summary>Crate a simple game</summary>
+
+* [[Crate a simple game]]
+</details>
