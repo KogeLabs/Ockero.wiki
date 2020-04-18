@@ -1,10 +1,9 @@
-# Table of Contents
-<details><summary>Getting Started</summary>
+## Table of Contents
 
-* [[Getting Started]]
-</details>
+1. [[Getting Started]]
+2. [[Crate a simple game]]
 
-<details><summary>Crate a simple game</summary>
+<details><summary>TODO</summary>
 
-* [[Crate a simple game]]
+
 </details>
