@@ -99,7 +99,38 @@ override fun render(g: Graphics) {
 }
 ```
 ## Handel User input
+All of the input facilities are accessed via following functions:
+``` Kotlin
+class MyGame(width: Int, height: Int, title: String) : Game(width, height, title) {
+    ...
+    override fun keyDown(e: KeyDownEvent) {
+        when(e.key){
+            Key.KEY_UP -> sprite.moveY(-5f)
+            Key.KEY_DOWN -> sprite.moveY(5f)
+            Key.KEY_LEFT -> sprite.moveX(-5f)
+            Key.KEY_RIGHT -> sprite.moveX(5f)
+        }
+    }
 
+    override fun mouseButtonPressed(e: MousePressedEvent) {
+        println(e.button)
+    }
 
+    override fun mouseButtonReleased(e: MouseReleasedEvent) {
+        println(e.button)
+    }
 
+    override fun mouseCursorEnter(e: MouseCursorEnterEvent) {
+        println(e.entered)
+    }
 
+    override fun mouseMoved(e: MouseMovedEvent) {
+        xMouse = e.xpos
+        yMouse = e.ypos
+    }
+
+    override fun mouseScrolled(e: MouseScrollEvent) {
+        println("${e.xoffset} ${e.yoffset}")
+    }
+...
+```
