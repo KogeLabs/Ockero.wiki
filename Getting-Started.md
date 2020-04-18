@@ -8,8 +8,9 @@
 * Extract the zip file
 * Open the extracted folder directly in the IntelliJ IDEA
 * Wait until the gradle build is finished
+
 **If you doesn't have IntelliJ IDEA ore Gradle**
-* do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Koge folder.
+* Do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Koge folder.
 ### Folder structure 
 ```
 +- src
