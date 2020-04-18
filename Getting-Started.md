@@ -8,14 +8,14 @@
 * Extract the zip file
 * Open the extracted folder directly in the IntelliJ IDEA
 * Wait until the gradle build is finished
-### If you doesn't have IntelliJ IDEA ore Gradle
+**If you doesn't have IntelliJ IDEA ore Gradle**
 * do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Koge folder.
 ### Folder structure 
 ```
 +- src
     -- main
        -- kotlin
-          -- app        // In the folder you can place your code
+          -- app        // In the folder **app** you can place your code
           -- org.kotlin // The kotlin code for Koge
        -- resources
           -- shaders 
@@ -26,7 +26,9 @@
 * Lwjgl 3
 * JOML
 * Stb
-Gradle Kotlin SDL dependencies configuration:
+
+**Gradle Kotlin SDL dependencies configuration:**
+
 ``` Kotlin
 ...
 dependencies {
