@@ -4,8 +4,8 @@ In this page we'll look at:
 1. Creating the Game scene
 2. Drawing Sprites
 3. Drawing Text
-4. Handel User input
-5. Playing sound effects 
+4. Handel User input 
+5. Playing sound effects (TODO)
 
 ## Project Setup
 Refer to the page [Getting Started](https://github.com/MoncefYabi/Koge/wiki/Getting-Started).
@@ -98,7 +98,8 @@ override fun render(g: Graphics) {
         g.drawText("Dummy text",10f,10f)
 }
 ```
- 
+## Handel User input
+
 
 
 
