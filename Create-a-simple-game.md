@@ -134,4 +134,4 @@ class MyGame(width: Int, height: Int, title: String) : Game(width, height, title
     }
 ...
 ```
-The complete example code can be found [here](https://github.com/MoncefYabi/Koge/blob/master/src/main/kotlin/app/app_example.kt).
+The complete example code can be found [here](https://github.com/KogeLabs/koge-samples/blob/master/src/test/kotlin/org/koge/samples/app.kt).
