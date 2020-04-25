@@ -4,7 +4,8 @@
 
 ## Project Setup
 
-* Download the project source code from the Koge [repository](https://github.com/MoncefYabi/Koge/archive/master.zip)
+The easiest way to get started is to download a template project from the [Koge-Samples](https://github.com/KogeLabs/koge-samples) repository:
+* Download the project source code from [Koge-Samples.zip](https://github.com/KogeLabs/koge-samples/archive/master.zip)
 * Extract the zip file
 * Open the extracted folder directly in the IntelliJ IDEA
 * Wait until the gradle build is finished
@@ -16,8 +17,8 @@
 +- src
     -- main
        -- kotlin
-          -- app        // In the folder **app** you can place your code
-          -- org.kotlin // The kotlin code for Koge
+          -- org.kotlin.simples
+             -- app        // In the package **app** you can place your code
        -- resources
           -- shaders 
           -- textures
@@ -28,27 +29,65 @@
 * JOML
 * Stb
 
-**Gradle Kotlin SDL dependencies configuration:**
-
-``` Kotlin
-...
-dependencies {
-    implementation(kotlin("stdlib-jdk8"))
-    implementation(platform("org.lwjgl:lwjgl-bom:$lwjglVersion"))
-
-    implementation("org.lwjgl", "lwjgl")
-    implementation("org.lwjgl", "lwjgl-assimp")
-    implementation("org.lwjgl", "lwjgl-glfw")
-    implementation("org.lwjgl", "lwjgl-openal")
-    implementation("org.lwjgl", "lwjgl-opengl")
-    implementation("org.lwjgl", "lwjgl-stb")
-    runtimeOnly("org.lwjgl", "lwjgl", classifier = lwjglNatives)
-    runtimeOnly("org.lwjgl", "lwjgl-assimp", classifier = lwjglNatives)
-    runtimeOnly("org.lwjgl", "lwjgl-glfw", classifier = lwjglNatives)
-    runtimeOnly("org.lwjgl", "lwjgl-openal", classifier = lwjglNatives)
-    runtimeOnly("org.lwjgl", "lwjgl-opengl", classifier = lwjglNatives)
-    runtimeOnly("org.lwjgl", "lwjgl-stb", classifier = lwjglNatives)
-    implementation("org.joml", "joml", jomlVersion)
+### Gradle configuration file:
+You can use the following Gradle build script in your project to set up a Koge:
+```Groovy
+plugins {
+    id 'org.jetbrains.kotlin.jvm' version '1.3.72'
 }
-...
+
+group 'org.github.kogelabs'
+version '1.0-SNAPSHOT'
+project.ext.lwjglVersion = "3.2.3"
+project.ext.jomlVersion = "1.9.24"
+project.ext.kogeVersion = "0.1.1.2"
+
+repositories {
+    mavenCentral()
+}
+
+switch (org.gradle.internal.os.OperatingSystem.current()) {
+    case org.gradle.internal.os.OperatingSystem.LINUX:
+        def osArch = System.getProperty("os.arch")
+        project.ext.lwjglNatives = osArch.startsWith("arm") || osArch.startsWith("aarch64")
+                ? "natives-linux-${osArch.contains("64") || osArch.startsWith("armv8") ? "arm64" : "arm32"}"
+                : "natives-linux"
+        break
+    case org.gradle.internal.os.OperatingSystem.MAC_OS:
+        project.ext.lwjglNatives = "natives-macos"
+        break
+    case org.gradle.internal.os.OperatingSystem.WINDOWS:
+        project.ext.lwjglNatives = System.getProperty("os.arch").contains("64") ? "natives-windows" : "natives-windows-x86"
+        break
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8"
+
+    //Lwjgl dependencies
+    implementation platform("org.lwjgl:lwjgl-bom:$lwjglVersion")
+    implementation "org.lwjgl:lwjgl"
+    implementation "org.lwjgl:lwjgl-assimp"
+    implementation "org.lwjgl:lwjgl-glfw"
+    implementation "org.lwjgl:lwjgl-openal"
+    implementation "org.lwjgl:lwjgl-opengl"
+    implementation "org.lwjgl:lwjgl-stb"
+    runtimeOnly "org.lwjgl:lwjgl::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-assimp::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-glfw::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-openal::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-opengl::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-stb::$lwjglNatives"
+    implementation "org.joml:joml:${jomlVersion}"
+
+    //Koge dependencies
+    implementation "com.github.kogelabs:koge-jvm:$kogeVersion"
+}
+
+compileKotlin {
+    kotlinOptions.jvmTarget = "1.8"
+}
+compileTestKotlin {
+    kotlinOptions.jvmTarget = "1.8"
+}
 ```
