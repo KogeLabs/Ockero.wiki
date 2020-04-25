@@ -41,9 +41,10 @@ class MyGame(width: Int, height: Int, title: String) : Game(width, height, title
 
 fun main() {
     // Create the game scene with a 800x600 window
-    val myGame= MyGame(800, 600, "Koge Game")
-    // let start our game
-    myGame.start()
+    MyGame(800, 600, "Koge Game").apply {
+        // let start our game
+        start()
+    }
 }
 ```
 
