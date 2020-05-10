@@ -28,6 +28,8 @@ The easiest way to get started is to download a template project from the [Koge-
 * Lwjgl 3
 * JOML
 * Stb
+* JBox2D
+* Klaxon
 
 ### Gradle configuration file:
 You can use the following Gradle build script in your project to set up a Koge:
