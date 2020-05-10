@@ -28,7 +28,7 @@ The easiest way to get started is to download a template project from the [Koge-
 * Lwjgl 3
 * JOML
 * Stb
-* JBox2D
+* [JBox2D](https://github.com/jbox2d)
 * Klaxon
 
 ### Gradle configuration file:
