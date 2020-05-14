@@ -47,6 +47,7 @@ project.ext.kogeVersion = "0.1.1.3"
 
 repositories {
     mavenCentral()
+    jcenter()
 }
 
 switch (org.gradle.internal.os.OperatingSystem.current()) {
@@ -85,7 +86,7 @@ dependencies {
 
     //Koge dependencies
     implementation "com.github.kogelabs:koge-jvm:$kogeVersion"
-implementation 'org.jbox2d:jbox2d-library:2.2.1.1'
+    implementation 'org.jbox2d:jbox2d-library:2.2.1.1'
 
 
     implementation 'com.beust:klaxon:5.2'
