@@ -21,7 +21,7 @@ The easiest way to get started is to download a template project from the [Koge-
              -- app        // In the package **app** you can place your code
        -- resources
           -- sounds
-          -- level
+          -- levels
           -- textures
     -- test
 ```
