@@ -20,7 +20,8 @@ The easiest way to get started is to download a template project from the [Koge-
           -- org.kotlin.samples
              -- app        // In the package **app** you can place your code
        -- resources
-          -- shaders 
+          -- sounds
+          -- level
           -- textures
     -- test
 ```
