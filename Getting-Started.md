@@ -5,7 +5,7 @@
 ## Project Setup
 
 The easiest way to get started is to download a template project from the [Koge-Samples](https://github.com/KogeLabs/koge-samples) repository:
-* Download the project source code from [Koge-Samples.zip](https://github.com/KogeLabs/koge-samples/archive/master.zip)
+* Download the project source code as a compressed file [Koge-Samples.zip](https://github.com/KogeLabs/koge-samples/archive/master.zip)
 * Extract the zip file
 * Open the extracted folder directly in the IntelliJ IDEA
 * Wait until the gradle build is finished
