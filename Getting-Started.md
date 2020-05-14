@@ -85,6 +85,10 @@ dependencies {
 
     //Koge dependencies
     implementation "com.github.kogelabs:koge-jvm:$kogeVersion"
+implementation 'org.jbox2d:jbox2d-library:2.2.1.1'
+
+
+    implementation 'com.beust:klaxon:5.2'
 }
 
 compileKotlin {
