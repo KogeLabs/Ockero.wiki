@@ -56,7 +56,9 @@ val scene1 = scene("Level 1") {
 fun main() {
   game(800, 600, "Koge") {
       +scene1 // The scene object is added to the game using the + operator 
-      whenInit {}
+      whenInit {
+         setActiveScene("Level 1") // set the active scene in case we have multiple scene object created
+      }
       whenUpdate {}
       render {}
       whenDestroy {}
@@ -71,9 +73,9 @@ Lets create a sprite using the following resource:
 
 ![Sprite example](https://raw.githubusercontent.com/KogeLabs/koge-samples/master/src/main/resources/textures/enemy.png)
 
-In koge we can create a static Sprite or an animated Sprite using a Sprite sheet. In this example we will crate an animated Sprite. We will be content with only tow animations frames. 
+In koge we can create a static Sprite or an animated Sprite using a Sprite sheet. In this example we will crate an animated Sprite. 
 
-The Sprite sheet in this example contains 8*8 images, the first animation have the start index 1 and the end index 2. (image 1 form the top left to the image 2 from the top left)
+The Sprite sheet in this example contains 8*8 images, the first animation have the start index 1 and the end index 2. (image 1 form the top left to the image 2 from the top left) In this example we will be content with only tow animations frames. 
 ``` Kotlin 
 val enemy= animatedsprite(8,8){ // The Sprite sheet contains 8*8 images 
     texturePath="/textures/enemy.png" // Resource path
@@ -95,34 +97,35 @@ val enemy= animatedsprite(8,8){ // The Sprite sheet contains 8*8 images
         end=3 // Third image from the top left
         loop=false
     }
-
+    // Set the default animation to start with
     activeAnimationName="orange"
 
 }
 ```
 
-In the render function we can draw the sprite:
-``` Kotlin 
-override fun init() {
-        sprite.init() // init the Sprite and load the image sprite to the GPU.
-}
+The new created animation Sprite can be added to the scene using the "**+**" operator:
 
-override fun render(g: Graphics) {
-        g.draw(sprite) // We use the Class Graphics to render the Sprite on the scene.
+``` Kotlin 
+val scene1 = scene("Level 1") {
+   +enemy // Add the new Sprite the the scene using the "**+**" operator
+   ...
 }
 ```
+
 ## Drawing Text
-We need first to set the Font to use in the Game session. Koge will generate the font from the java.awt library. 
+We need first to set the Font to use in the Game session. Koge will generate the font from the java.awt library. The font object is a global object and it should be initialized in the game block.  
 The code should look like this:
 
 ``` Kotlin 
-override fun init() {
-        font.init(java.awt.Font(java.awt.Font.MONOSPACED, java.awt.Font.PLAIN, 16), true)
-}
-
-override fun render(g: Graphics) {
-        g.drawText("Dummy text",10f,10f)
-}
+game(800, 600, "Koge") {
+        ...
+        whenInit {
+            font.init(Font("Comic Sans MS", Font.PLAIN, 16), true) // Initialize the font object from the java.awt.Font.
+            ...
+        }
+        render {
+            g.drawText("This is a text", 10f, 10f) // In the render block we will draw the text string using the drawText method from the g object.
+        }
 ```
 ## Handel User input
 All of the input facilities are accessed via following functions:
@@ -160,4 +163,17 @@ class MyGame(width: Int, height: Int, title: String) : Game(width, height, title
     }
 ...
 ```
+
+## Handel User input
+TODO
+
+## Playing sound effects
+TODO
+
+## Load Game Level
+TODO
+
+## Physics using JBox2D
+TODO
+
 The complete example code can be found [here](https://github.com/KogeLabs/koge-samples/blob/master/src/main/kotlin/org/koge/samples/app.kt).
