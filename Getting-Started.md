@@ -43,7 +43,7 @@ group 'org.github.kogelabs'
 version '1.0-SNAPSHOT'
 project.ext.lwjglVersion = "3.2.3"
 project.ext.jomlVersion = "1.9.24"
-project.ext.kogeVersion = "0.1.1.3"
+project.ext.kogeVersion = "0.1.1.4"
 
 repositories {
     mavenCentral()
