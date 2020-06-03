@@ -33,7 +33,7 @@ The easiest way to get started is to download a template project from the [Koge-
 * Klaxon
 
 ### Gradle configuration file:
-You can use the following Gradle build script in your project to set up a Koge:
+You can use the following Gradle build script in your project to set up a Koge project:
 ```Groovy
 plugins {
     id 'org.jetbrains.kotlin.jvm' version '1.3.72'
