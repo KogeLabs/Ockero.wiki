@@ -73,7 +73,7 @@ Lets create a sprite using the following resource:
 
 ![Sprite example](https://raw.githubusercontent.com/KogeLabs/koge-samples/master/src/main/resources/textures/enemy.png)
 
-In koge we can create a static Sprite or an animated Sprite using a Sprite sheet. In this example we will crate an animated Sprite. 
+In Koge we can create a static Sprite or an animated Sprite using a Sprite sheet. In this example we will crate an animated Sprite. 
 
 The Sprite sheet in this example contains 8*8 images, the first animation have the start index 1 and the end index 2. (image 1 form the top left to the image 2 from the top left) In this example we will be content with only tow animations frames. 
 ``` Kotlin 
