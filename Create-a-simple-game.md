@@ -107,7 +107,7 @@ The new created animation Sprite can be added to the scene using the "**+**" ope
 
 ``` Kotlin 
 val scene1 = scene("Level 1") {
-   +enemy // Add the new Sprite the the scene using the "**+**" operator
+   +enemy // Add the new Sprite to the scene using the "**+**" operator
    ...
 }
 ```
