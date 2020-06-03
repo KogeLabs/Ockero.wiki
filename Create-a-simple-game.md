@@ -107,14 +107,14 @@ The new created animation Sprite can be added to the scene using the "**+**" ope
 
 ``` Kotlin 
 val scene1 = scene("Level 1") {
-   +enemy // Add the new Sprite to the scene using the "**+**" operator
+   +enemy // Add the new Sprite to the scene using the + operator
    ...
 }
 ```
 
 ## Drawing Text
 We need first to set the Font to use in the Game session. Koge will generate the font from the java.awt library. The font object is a global object and it should be initialized in the game block.  
-The code should look like this:
+The code should looks like this:
 
 ``` Kotlin 
 game(800, 600, "Koge") {
