@@ -12,7 +12,7 @@ The easiest way to get started is to download a template project from the [Koge-
 
 **If you doesn't have IntelliJ IDEA ore Gradle**
 * Do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Koge folder.
-### Folder structure 
+### Source folder structure 
 ```
 +- src
     -- main
