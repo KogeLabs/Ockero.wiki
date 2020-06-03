@@ -157,10 +157,10 @@ Example:
 ``` Kotlin
 whenKeyPressed {
         when(key.id){
-            Keys.KEY_UP -> enemy.moveY(-5f)
-            Keys.KEY_DOWN -> enemy.moveY(5f)
-            Keys.KEY_LEFT -> enemy.moveX(-5f)
-            Keys.KEY_RIGHT -> enemy.moveX(5f)
+            Keys.KEY_UP -> mario.moveY(-5f)
+            Keys.KEY_DOWN -> mario.moveY(5f)
+            Keys.KEY_LEFT -> mario.moveX(-5f)
+            Keys.KEY_RIGHT -> mario.moveX(5f)
         }
 }
 ```
