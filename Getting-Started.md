@@ -12,7 +12,7 @@ The easiest way to get started is to download a template project from the [Koge-
 
 **For Mac OS users:**
 Mac OS requires the use of the JVM argument: -XstartOnFirstThread .
-In your IntelliJ Run/Debug configuration add -XstartOnFirstThread to the VM Options and rerun the 'app.kt'.
+In your IntelliJ Run/Debug configuration add -XstartOnFirstThread to the VM Options.
 
 
 **If you doesn't have IntelliJ IDEA ore Gradle**
