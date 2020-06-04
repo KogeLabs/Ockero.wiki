@@ -13,7 +13,7 @@ The easiest way to get started is to download a template project from the [Koge-
 **For Mac OS users:**
 Mac OS requires the use of the JVM argument: -XstartOnFirstThread .
 In your IntelliJ Run/Debug configuration add -XstartOnFirstThread to the VM Options and rerun the 'app.kt'.
-![IntelliJ Run/Debug configuration ](https://i.stack.imgur.com/Mwy5N.png)
+
 
 **If you doesn't have IntelliJ IDEA ore Gradle**
 * Do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Koge folder.
