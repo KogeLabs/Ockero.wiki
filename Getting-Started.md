@@ -4,8 +4,8 @@
 
 ## Project Setup
 
-The easiest way to get started is to download a template project from the [Koge-Samples](https://github.com/KogeLabs/koge-samples) repository:
-* Download the project source code as a compressed file [Koge-Samples.zip](https://github.com/KogeLabs/koge-samples/archive/master.zip)
+The easiest way to get started is to download a template project from the [Ockero-Samples](https://github.com/OckeroLabs/Ockero-samples) repository:
+* Download the project source code as a compressed file [Ockero-Samples.zip](https://github.com/OckeroLabs/Ockero-samples/archive/master.zip)
 * Extract the zip file
 * Open the extracted folder directly in the IntelliJ IDEA
 * Wait until the gradle build is finished
@@ -16,7 +16,7 @@ In your IntelliJ Run/Debug configuration add -XstartOnFirstThread to the VM Opti
 
 
 **If you doesn't have IntelliJ IDEA ore Gradle**
-* Do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Koge folder.
+* Do same as above but instead of using the IntelliJ IDEA run gradlew.bat or just gradlew located in the root Ockero folder.
 ### Source folder structure 
 ```
 +- src
@@ -38,17 +38,17 @@ In your IntelliJ Run/Debug configuration add -XstartOnFirstThread to the VM Opti
 * Klaxon
 
 ### Gradle configuration file:
-You can use the following Gradle build script in your project to set up a Koge project:
+You can use the following Gradle build script in your project to set up a Ockero project:
 ```Groovy
 plugins {
     id 'org.jetbrains.kotlin.jvm' version '1.3.72'
 }
 
-group 'org.github.kogelabs'
+group 'org.github.Ockerolabs'
 version '1.0-SNAPSHOT'
 project.ext.lwjglVersion = "3.2.3"
 project.ext.jomlVersion = "1.9.24"
-project.ext.kogeVersion = "0.1.1.4"
+project.ext.OckeroVersion = "0.1.1.4"
 
 repositories {
     mavenCentral()
@@ -89,8 +89,8 @@ dependencies {
     runtimeOnly "org.lwjgl:lwjgl-stb::$lwjglNatives"
     implementation "org.joml:joml:${jomlVersion}"
 
-    //Koge dependencies
-    implementation "com.github.kogelabs:koge-jvm:$kogeVersion"
+    //Ockero dependencies
+    implementation "com.github.Ockerolabs:Ockero-jvm:$OckeroVersion"
     implementation 'org.jbox2d:jbox2d-library:2.2.1.1'
 
 
