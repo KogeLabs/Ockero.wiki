@@ -4,8 +4,8 @@
 
 ## Project Setup
 
-The easiest way to get started is to download a template project from the [Ockero-Samples](https://github.com/OckeroLabs/Ockero-samples) repository:
-* Download the project source code as a compressed file [Ockero-Samples.zip](https://github.com/OckeroLabs/Ockero-samples/archive/master.zip)
+The easiest way to get started is to download a template project from the [Ockero-Samples](https://github.com/KogeLabs/Ockero-samples) repository:
+* Download the project source code as a compressed file [Ockero-Samples.zip](https://github.com/kogeLabs/Ockero-samples/archive/master.zip)
 * Extract the zip file
 * Open the extracted folder directly in the IntelliJ IDEA
 * Wait until the gradle build is finished
