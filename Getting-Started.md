@@ -48,7 +48,7 @@ group 'org.github.Ockerolabs'
 version '1.0-SNAPSHOT'
 project.ext.lwjglVersion = "3.2.3"
 project.ext.jomlVersion = "1.9.24"
-project.ext.OckeroVersion = "0.1.1.4"
+project.ext.OckeroVersion = "0.1.1.5"
 
 repositories {
     mavenCentral()
